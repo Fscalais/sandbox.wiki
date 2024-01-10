@@ -8,6 +8,15 @@ On peut voir que ça ne fonctionne pas comme prévu.
 
 ***
 
-
 Lors d'un dig en précisant l'ip du resolveur , il y a une réponse pour "www.google.com". Et on peut voir que le resolveur fonctionne bien.  
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/5c78e95f-ef2c-4330-ab19-739e5402f6db)
+
+***
+
+On peut donc voir que le problème se trouve dans le DHCP et que nous avons besoin de rajouter une option domain-name-servers 192.168.0.1 pour indiquer l'ip du résolveur par défaut.  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/d6f8aaf4-981f-4d4e-a723-0a459044e64a)
+
+
+***
+Après avoir relancé le serveur DHCP, nous pouvons ping "www.google.com" depuis le client.  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/33600d81-544e-4f16-a144-31690f86e3fc)
