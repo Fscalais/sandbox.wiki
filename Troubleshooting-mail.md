@@ -3,6 +3,11 @@
 Je vais d'abord ping le serveur mail depuis le client pour voir si il y a accès.  
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/4643674c-268b-45fc-8939-25a71e630fc4)
 
+![image](https://github.com/Fscalais/sandbox/assets/127421223/0ffbb4d1-77fc-44ba-928c-dceecf1d5f96)
+![image](https://github.com/Fscalais/sandbox/assets/127421223/14440a4d-1f99-4de6-bf84-7d78801f8df7)
+
+![image](https://github.com/Fscalais/sandbox/assets/127421223/917d25f3-6234-4cd1-a089-d94e8142e3ea)
+
 
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/39345473-c7f8-4066-a27b-62dd61583892)
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/eaef9521-c96f-45d0-bcb5-1145e9312bd1)  
@@ -10,4 +15,6 @@ Je vais d'abord ping le serveur mail depuis le client pour voir si il y a accès
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/a34d7bae-5d1d-4080-8fbb-09be68e8681c)
 
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/af4c6a74-c283-4b04-8df6-5cdecbd9b153)
+
+![image](https://github.com/Fscalais/sandbox/assets/127421223/8227f895-a83a-459e-a514-c7d4945983b4)
 
