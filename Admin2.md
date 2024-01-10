@@ -2,7 +2,7 @@
 _Scalais Florian 10/01/2024 2TL2_
 
 ## Introduction et concept théorique
-Pour comprendre de quoi on parle, voici une petite explication de certains concepts important:  
+### Pour comprendre de quoi on parle, voici une petite explication de certains concepts important:  
 Protocoles de transport utilisé : 
 TCP (Transmission Control Protocol) : fiable car s'assure que les données sont correctement reçues par la destination en utilisant des mécanismes de retransmission, d'acquittement, et de contrôle de flux.  
 Utilise des ports pour le multiplexage et le démultiplexage. Chaque application sur une machine a un port unique, ce qui permet à TCP de gérer plusieurs connexions simultanées vers différentes applications.
