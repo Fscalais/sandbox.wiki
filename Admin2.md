@@ -1,6 +1,16 @@
 # Troubleshooting DNS
 _Scalais Florian 10/01/2024 2TL2_
 
+## Introduction et concept théorique
+Pour comprendre de quoi on parle, voici une petite explication de certains concepts important:  
+Protocoles de transport utilisé : 
+TCP (Transmission Control Protocol) : fiable car s'assure que les données sont correctement reçues par la destination en utilisant des mécanismes de retransmission, d'acquittement, et de contrôle de flux.  
+Utilise des ports pour le multiplexage et le démultiplexage. Chaque application sur une machine a un port unique, ce qui permet à TCP de gérer plusieurs connexions simultanées vers différentes applications.
+
+
+UDP (User Datagram Protocol) : Ne garantit pas la fiabilité. Il n'y a pas de mécanismes intégrés pour la retransmission des données perdues.  
+UDP utilise des ports pour le multiplexage et le démultiplexage, mais sans le mécanisme de connexion de TCP.
+
 ## Troubleshoot 1
 
 Tout d'abord j'ai essayé de ping "www.google.com" pour vérifier le fonctionnement du resolver.
