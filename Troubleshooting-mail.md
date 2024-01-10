@@ -3,6 +3,8 @@
 Je vais d'abord ping le serveur mail depuis le client pour voir si il y a accès.  
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/4643674c-268b-45fc-8939-25a71e630fc4)
 
+Je vais ensuite envoyer un mail via mutt sur le poste client 1 (toto)
+
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/0ffbb4d1-77fc-44ba-928c-dceecf1d5f96)
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/14440a4d-1f99-4de6-bf84-7d78801f8df7)
 
