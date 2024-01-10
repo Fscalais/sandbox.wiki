@@ -8,6 +8,12 @@ On peut voir que ça ne fonctionne pas comme prévu.
 
 ***
 
+Lors d'un dig en précisant l'ip du resolveur , il y a une réponse pour "www.google.com". Et on peut voir que le resolveur fonctionne bien.  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/fdd695ae-c41a-4abe-a6b6-39978bc02363)  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/1cac2f35-6cbb-4273-b108-032e7d0cdc5b)  
+
+***
+
 On peut donc voir que le problème se trouve dans le DHCP et que nous avons besoin de rajouter une option domain-name-servers 192.168.0.1 pour indiquer l'ip du résolveur par défaut.  
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/d6f8aaf4-981f-4d4e-a723-0a459044e64a)
 
