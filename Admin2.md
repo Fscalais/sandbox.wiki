@@ -51,6 +51,35 @@ Et que la zone reverse fonctionne elle aussi en utilisant un nslookup.
 
 ## Troubleshoot 3
 
+Pour commencer nous faisons un ping pour regarder si le résolveur fonctionne et l’on peut voir que la requête fonctionne et l’on voit bien dans la capture wireshark la requête DNS.  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/38fd3148-cd2e-4ac3-bede-5546e63e42fb)    
+![image](https://github.com/Fscalais/sandbox/assets/127421223/6ff092d5-7054-4869-bf71-b46c12d359a6)  
+
+***
+Un nslookup de l’ip 192.168.0.4 nous renvoie bien le nom de domaine correspondant donc la zone reverse du SOA fonctionne.  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/4e9b0647-69db-4804-a4fb-1b0a772a2d90)  
+
+***
+Lors d’un ping vers “www.formation.lab“ l’on peut bien observer la requête du résolveur au serveur SOA via la trace wireshark mais nous ne recevons pas de réponse correcte. Le problème se trouve donc dans la zone forward du SOA.  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/a170dafa-5588-4ff5-ad6d-d905fa70f0db)  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/16adba65-5883-427e-8d3d-cd8503118890)
+
+***
+Dans le named.conf du SOA nous pouvons voir que la zone forward a l’air d'être bien configurée.
+![image](https://github.com/Fscalais/sandbox/assets/127421223/d3c98cfb-77a5-42a0-9181-e88430434d41)  
+
+Nous regardons alors dans le fichier zone forward et voyons ces deux erreurs. Il manque des points après les “soa.formation.lab”  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/f2b391d3-94c0-4f98-bdf9-5394b4ca9e06)
+
+***
+Nous pouvons voir maintenant avec un ping que la requête DNS fonctionne bien.  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/117e622f-6381-4712-a424-d4b0dc6061bb)
+
+
+
+
+
+
 
 
 
