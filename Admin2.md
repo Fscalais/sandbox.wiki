@@ -7,13 +7,6 @@ Tout d'abord j'ai essayé de ping "www.google.com" pour vérifier le fonctionnem
 On peut voir que ça ne fonctionne pas comme prévu.
 
 ***
-Lors du ping vers google.com on ne voit aucune trace s'afficher vers le résolveur.  
-![image](https://github.com/Fscalais/sandbox/assets/127421223/586523a2-0692-44ef-b6e4-b01fff4dac5c)
-![image](https://github.com/Fscalais/sandbox/assets/127421223/6a5c3c3a-9bf4-4ea9-ad65-750df3a4d11d)
-
-
-***
-
 
 Lors d'un dig en précisant l'ip du resolveur , il y a une réponse pour "www.google.com". Et on peut voir que le resolveur fonctionne bien.  
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/fdd695ae-c41a-4abe-a6b6-39978bc02363)  
