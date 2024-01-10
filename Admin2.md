@@ -5,11 +5,16 @@ _Scalais Florian 10/01/2024 2TL2_
 ### Pour comprendre de quoi on parle, voici une petite explication de certains concepts important:  
 Protocoles de transport utilisé : 
 TCP (Transmission Control Protocol) : fiable car s'assure que les données sont correctement reçues par la destination en utilisant des mécanismes de retransmission, d'acquittement, et de contrôle de flux.  
-Utilise des ports pour le multiplexage et le démultiplexage. Chaque application sur une machine a un port unique, ce qui permet à TCP de gérer plusieurs connexions simultanées vers différentes applications.
+Utilise des ports pour le multiplexage et le démultiplexage. Chaque application sur une machine a un port unique, ce qui permet à TCP de gérer plusieurs connexions simultanées vers différentes applications.  
+TCP offre un contrôle de flux pour éviter la congestion du réseau. Il ajuste le débit de transmission en fonction de la capacité du réseau et de la réception par le destinataire.  
+TCP est capable de gérer la congestion du réseau en ajustant son débit en fonction de la congestion détectée.
 
+***
 
 UDP (User Datagram Protocol) : Ne garantit pas la fiabilité. Il n'y a pas de mécanismes intégrés pour la retransmission des données perdues.  
-UDP utilise des ports pour le multiplexage et le démultiplexage, mais sans le mécanisme de connexion de TCP.
+UDP utilise des ports pour le multiplexage et le démultiplexage, mais sans le mécanisme de connexion de TCP.  
+UDP ne propose pas de mécanismes de contrôle de flux intégrés.  
+UDP n'a pas de mécanismes de contrôle de congestion intégrés.
 
 ## Troubleshoot 1
 
