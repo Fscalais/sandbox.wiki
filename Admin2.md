@@ -9,7 +9,8 @@ On peut voir que ça ne fonctionne pas comme prévu.
 ***
 
 Lors d'un dig en précisant l'ip du resolveur , il y a une réponse pour "www.google.com". Et on peut voir que le resolveur fonctionne bien.  
-![image](https://github.com/Fscalais/sandbox/assets/127421223/5c78e95f-ef2c-4330-ab19-739e5402f6db)
+![image](https://github.com/Fscalais/sandbox/assets/127421223/7515b476-2ac1-468b-aeed-806c22394a50)
+
 
 ***
 
