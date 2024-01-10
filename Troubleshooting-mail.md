@@ -29,11 +29,16 @@ Dans le fichier dovecot.conf il y a une erreur dans mail_location. Il faut rempl
   
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/a34d7bae-5d1d-4080-8fbb-09be68e8681c)
 
+***
+
+Relancer mutt chez l'utilisateur tutu et renvoyer un mail pour tester que ça fonctionne bien.  
+
+![image](https://github.com/Fscalais/sandbox/assets/127421223/14440a4d-1f99-4de6-bf84-7d78801f8df7)
+
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/917d25f3-6234-4cd1-a089-d94e8142e3ea)
 
  
 
-![image](https://github.com/Fscalais/sandbox/assets/127421223/14440a4d-1f99-4de6-bf84-7d78801f8df7)
 
 
 
