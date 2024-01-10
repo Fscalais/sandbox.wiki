@@ -9,6 +9,13 @@ Je vais ensuite envoyer un mail via mutt sur le poste client 1 (toto)
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/3883e294-3fa6-4fe7-b895-7aec29509c63)  
 SMTP session failed  
 
+***
+En fouillant dans le fichier main.cf, on peut voir une erreur à la ligne mynetworks. Il faut modifier l'addresse 182.168.0.0/24 par 192.168.0.0/24.  
+Il faut relancer le serveur mail et ensuite c'est bon. 
+![image](https://github.com/Fscalais/sandbox/assets/127421223/39345473-c7f8-4066-a27b-62dd61583892)
+![image](https://github.com/Fscalais/sandbox/assets/127421223/eaef9521-c96f-45d0-bcb5-1145e9312bd1) 
+
+
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/14440a4d-1f99-4de6-bf84-7d78801f8df7)
 
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/917d25f3-6234-4cd1-a089-d94e8142e3ea)
