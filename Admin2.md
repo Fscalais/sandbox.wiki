@@ -8,7 +8,8 @@ On peut voir que ça ne fonctionne pas comme prévu.
 
 ***
 Lors du ping vers google.com on ne voit aucune trace s'afficher vers le résolveur.  
-![image](https://github.com/Fscalais/sandbox/assets/127421223/565934ba-81aa-405a-8fa6-12ced91db8fb)
+![image](https://github.com/Fscalais/sandbox/assets/127421223/586523a2-0692-44ef-b6e4-b01fff4dac5c)
+![image](https://github.com/Fscalais/sandbox/assets/127421223/6a5c3c3a-9bf4-4ea9-ad65-750df3a4d11d)
 
 
 ***
