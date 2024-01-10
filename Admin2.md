@@ -1,6 +1,6 @@
 # Troubleshooting DNS
 
-## Troubleshooting 1
+## Troubleshoot 1
 
 Tout d'abord j'ai essayé de ping "www.google.com" pour vérifier le fonctionnement du resolver.
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/d89422da-e72d-4927-9aba-701b66c78193)  
@@ -27,3 +27,14 @@ On peut donc voir que le problème se trouve dans le DHCP et que nous avons beso
 ***
 Après avoir relancé le serveur DHCP, nous pouvons ping "www.google.com" depuis le client.  
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/33600d81-544e-4f16-a144-31690f86e3fc)
+
+## Troubleshoot 2  
+
+Tout d'abord, j'ai fait un ping www.google.com et on peut voir que il n'y a pas de problème ici.  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/f6183595-2df4-4eb5-821d-8b1a3ecf7add)
+
+
+***
+Mais quand on essaie un ping vers www.formation.lab ça ne marche pas et il n'y a pas de requête DNS dans la capture Wireshark mais la requête arrive bien jusqu'au resolver.  
+
+
