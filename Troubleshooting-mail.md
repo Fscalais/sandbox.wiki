@@ -6,6 +6,9 @@ Je vais d'abord ping le serveur mail depuis le client pour voir si il y a accès
 Je vais ensuite envoyer un mail via mutt sur le poste client 1 (toto)
 
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/0ffbb4d1-77fc-44ba-928c-dceecf1d5f96)
+![image](https://github.com/Fscalais/sandbox/assets/127421223/3883e294-3fa6-4fe7-b895-7aec29509c63)
+SMTP session failed  
+
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/14440a4d-1f99-4de6-bf84-7d78801f8df7)
 
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/917d25f3-6234-4cd1-a089-d94e8142e3ea)
