@@ -31,9 +31,7 @@ Dans le fichier dovecot.conf il y a une erreur dans mail_location. Il faut rempl
 
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/917d25f3-6234-4cd1-a089-d94e8142e3ea)
 
-
-![image](https://github.com/Fscalais/sandbox/assets/127421223/39345473-c7f8-4066-a27b-62dd61583892)
-![image](https://github.com/Fscalais/sandbox/assets/127421223/eaef9521-c96f-45d0-bcb5-1145e9312bd1)  
+ 
 
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/14440a4d-1f99-4de6-bf84-7d78801f8df7)
 
