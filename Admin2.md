@@ -16,8 +16,8 @@ Lors du ping vers google.com on ne voit aucune trace s'afficher vers le résolve
 
 
 Lors d'un dig en précisant l'ip du resolveur , il y a une réponse pour "www.google.com". Et on peut voir que le resolveur fonctionne bien.  
-![image](https://github.com/Fscalais/sandbox/assets/127421223/fdd695ae-c41a-4abe-a6b6-39978bc02363)
-![image](https://github.com/Fscalais/sandbox/assets/127421223/1cac2f35-6cbb-4273-b108-032e7d0cdc5b)
+![image](https://github.com/Fscalais/sandbox/assets/127421223/fdd695ae-c41a-4abe-a6b6-39978bc02363)  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/1cac2f35-6cbb-4273-b108-032e7d0cdc5b)  
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/9285c476-71a0-4ee6-b438-241db7f245a5)
 
 ***
