@@ -26,8 +26,7 @@ L'envoie du mail du poste 1 marche mais la réception sur le poste 2 ne marche p
 Dans le fichier dovecot.conf il y a une erreur dans mail_location. Il faut remplacer le "/etc" par "/var".  
 
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/af4c6a74-c283-4b04-8df6-5cdecbd9b153)
-
-![image](https://github.com/Fscalais/sandbox/assets/127421223/14440a4d-1f99-4de6-bf84-7d78801f8df7)  
+  
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/a34d7bae-5d1d-4080-8fbb-09be68e8681c)
 
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/917d25f3-6234-4cd1-a089-d94e8142e3ea)
@@ -36,7 +35,7 @@ Dans le fichier dovecot.conf il y a une erreur dans mail_location. Il faut rempl
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/39345473-c7f8-4066-a27b-62dd61583892)
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/eaef9521-c96f-45d0-bcb5-1145e9312bd1)  
 
-
+![image](https://github.com/Fscalais/sandbox/assets/127421223/14440a4d-1f99-4de6-bf84-7d78801f8df7)
 
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/8227f895-a83a-459e-a514-c7d4945983b4)
 
