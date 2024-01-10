@@ -22,8 +22,9 @@ Il faut relancer le serveur mail et ensuite c'est bon.
 L'envoie du mail du poste 1 marche mais la réception sur le poste 2 ne marche pas. Pourtant le serveur mail a bien reçu le fichier.  
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/fd140cfe-3d28-459f-9acc-02105b0006c8)
 
-
-![image](https://github.com/Fscalais/sandbox/assets/127421223/14440a4d-1f99-4de6-bf84-7d78801f8df7)
+Dans le fichier dovecot.conf il y a une erreur dans mail_location. Il faut remplacer le "/etc" par "/var".
+![image](https://github.com/Fscalais/sandbox/assets/127421223/14440a4d-1f99-4de6-bf84-7d78801f8df7)  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/a34d7bae-5d1d-4080-8fbb-09be68e8681c)
 
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/917d25f3-6234-4cd1-a089-d94e8142e3ea)
 
