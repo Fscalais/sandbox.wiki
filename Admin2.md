@@ -37,6 +37,13 @@ Tout d'abord, j'ai fait un ping www.google.com et on peut voir que il n'y a pas 
 
 
 ***
-Mais quand on essaie un ping vers www.formation.lab ça ne marche pas et il n'y a pas de requête DNS dans la capture Wireshark mais la requête arrive bien jusqu'au resolver.  
+Mais quand on essaie un ping vers www.formation.lab ça ne marche pas et il n'y a pas de requête DNS dans la capture Wireshark.  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/340678cf-dfc8-4d26-ac0c-640ce68d6fca)  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/1e477b65-f4bc-499f-a12a-5f3cb5fedb79)
+
+***
+Lorsque l'on fait un dig en précisant l'ip du SOA pour vérifier son fonctionnement, nous avons une réponse et voyons une requête DNS dans la trace Wireshark. Le problème vient donc du resolver.
+
+
 
 
