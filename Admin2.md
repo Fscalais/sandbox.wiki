@@ -27,7 +27,8 @@ On peut donc voir que le problème se trouve dans le DHCP et que nous avons beso
 
 ***
 Après avoir relancé le serveur DHCP, nous pouvons ping "www.google.com" depuis le client.  
-![image](https://github.com/Fscalais/sandbox/assets/127421223/33600d81-544e-4f16-a144-31690f86e3fc)
+![image](https://github.com/Fscalais/sandbox/assets/127421223/f2be6705-0933-4d32-a382-c6ff3fb269f0)  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/5e1d1c19-a966-4612-87e0-c2aa53358848)
 
 ## Troubleshoot 2  
 
