@@ -8,9 +8,9 @@ On peut voir que ça ne fonctionne pas comme prévu.
 
 ***
 
-Lors d'un dig en précisant l'ip du resolveur , il y a une réponse pour "www.google.com". Et on peut voir que le resolveur fonctionne bien.  
-![image](https://github.com/Fscalais/sandbox/assets/127421223/fdd695ae-c41a-4abe-a6b6-39978bc02363)  
-![image](https://github.com/Fscalais/sandbox/assets/127421223/1cac2f35-6cbb-4273-b108-032e7d0cdc5b)  
+Lors du ping vers google.com nous ne voyons aucune trace s’afficher vers le résolveur.  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/c58baad1-442c-49aa-9d64-febabc44aa46)
+
 
 ***
 
