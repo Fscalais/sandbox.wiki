@@ -35,7 +35,23 @@ Mais quand on essaie un ping vers www.formation.lab ça ne marche pas et il n'y 
 ![image](https://github.com/Fscalais/sandbox/assets/127421223/1e477b65-f4bc-499f-a12a-5f3cb5fedb79)
 
 ***
-Lorsque l'on fait un dig en précisant l'ip du SOA pour vérifier son fonctionnement, nous avons une réponse et voyons une requête DNS dans la trace Wireshark. Le problème vient donc du resolver.
+En regardant dans le named.conf du résolveur on peut voir qu’il n’y a aucune zone qui forward les requêtes vers le formation.lab.  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/2e56409b-dda1-485d-bc3d-afa72f5eaebb)
+
+***
+On ajoute alors la zone forward et la zone reverse dans le named.conf du résolveur.  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/8d609daa-a522-4bef-b141-85870585c562)  
+
+Après avoir ajouté cela, nous pouvons voir qu’un ping vers www.formation.lab fonctionne maintenant.  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/b9cb6961-cee7-4e6c-98d7-7b7377991c68)
+![image](https://github.com/Fscalais/sandbox/assets/127421223/b5c3ca67-a759-4a46-8922-82b881d3cb4a)  
+Et que la zone reverse fonctionne elle aussi en utilisant un nslookup.  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/88474b93-0528-489a-9c68-a7a1126ccf4e)
+
+
+
+
+
 
 
 
