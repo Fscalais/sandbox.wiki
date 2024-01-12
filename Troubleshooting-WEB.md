@@ -9,8 +9,7 @@ Il y a un échange mais dès que le client appele le serveur apache, on voit que
 
 Nous avons observé que le port écouté dans le fichier port.conf est le 80 mais a été configuré
 au port 8080 sur le serveur via la commande “netstat -nltp”   
-![image](https://github.com/Fscalais/sandbox/assets/127421223/8cdc4e55-c352-4a18-8fb2-163a5d23cd83)  
-![image](https://github.com/Fscalais/sandbox/assets/127421223/9001ec93-2dd4-4130-824c-b6b127bd230d)  
+![image](https://github.com/Fscalais/sandbox/assets/127421223/8cdc4e55-c352-4a18-8fb2-163a5d23cd83)    
 
 ***
 Allons voir dans le fichier apach2.conf    
